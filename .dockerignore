@@ -1,0 +1,7 @@
+.git
+env
+.venv
+__pycache__
+*.pyc
+chroma/
+knowledge_base_FINAL_COMBINED.csv
