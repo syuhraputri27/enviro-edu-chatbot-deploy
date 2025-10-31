@@ -1,7 +1,11 @@
 .git
-env
+.gitignore            
+env                    
 .venv
 __pycache__
 *.pyc
-chroma/
+**/*.csv
 knowledge_base_FINAL_COMBINED.csv
+chroma/               
+contoh_struktur.json   
+load_data.py         
