@@ -29,8 +29,8 @@ chat_history_collection = db.get_collection("conversations")
 print("✅ Successfully connected to MongoDB Atlas.")
 
 print("Loading embedding model (this may take a while)...")
-embedding_model = SentenceTransformer('all-MiniLM-L6-v2')
-print("✅ Embedding model ('all-MiniLM-L6-v2') has been successfully loaded.")
+embedding_model = SentenceTransformer('paraphrase-MiniLM-L3-v2')
+print("✅ Embedding model ('paraphrase-MiniLM-L3-v2') has been successfully loaded.")
 
 # --- KODE BARU UNTUK KONEKSI HOSTING (CloudClient) ---
 try:

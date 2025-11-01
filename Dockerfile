@@ -11,6 +11,10 @@ COPY requirements.txt .
 # --target: menginstal packages ke lokasi spesifik, memfasilitasi transfer
 RUN pip install --no-cache-dir --target=/install -r requirements.txt
 
+# ✅ Tambahkan langkah ini untuk preload model biar tidak download ulang di Railway
+RUN python -c "from sentence_transformers import SentenceTransformer; SentenceTransformer('paraphrase-MiniLM-L3-v2')"
+
+
 # --- STAGE 2: PRODUCTION (Image Akhir yang Ringan) ---
 # Menggunakan image yang bersih dan ringan
 FROM python:3.10-slim
